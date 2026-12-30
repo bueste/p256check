@@ -1,0 +1,5 @@
+test/*.key
+test/*.csr
+test/*.ext
+test/*.srl
+test/*.pem
